@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "752174763952",
+    "project_id": "camisas-b044b",
+    "storage_bucket": "camisas-b044b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752174763952:android:b528aa321560560314d075",
+        "android_client_info": {
+          "package_name": "com.example.camisas_api"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk4Syat60638udo4YUGfRUM9CtrcFwD6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
